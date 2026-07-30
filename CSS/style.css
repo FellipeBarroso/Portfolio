@@ -1,0 +1,19 @@
+.lamps-section {
+    position: relative;
+    height: 300vh;
+    overflow: hidden;
+}
+
+.lamp {
+    position: absolute;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    will-change: transform;
+}
+
+.cord {
+    width: 1px;
+    background: #8a877e;
+}
