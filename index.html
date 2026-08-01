@@ -8,51 +8,47 @@
 </head>
 <body>
     <!-- Header -->
-    <header class="header">
-        <div class="menu container">
-            <!-- Nav -->
-            <img src="images/nav-bg.png" alt="">
-            <nav class="navbar">
-                <ul class="navbar-itens">
-                    <li class="nav-item"><a href="#home">HOME</a></li>
-                    <li class="nav-item"><a href="#sobre">SOBRE</a></li>
-                    <li class="nav-item"><a href="#projetos">PROJETOS</a></li>
-                    <li class="nav-item"><a href="#contatos">CONTATOS</a></li>
-                </ul>
-            </nav>
-
-        </div>
-    </header>
-
-    <!-- Main -->
-    <main class="main" id="home">
-        <div class="hero">
-            <!-- Nome e Parágrafo -->
-            <div class="hero-content container">
-                <h1 class="name">Fellipe Barroso</h1>
-                <p class="subtitle">Desenvolvedor Front-End especializado em HTML, CSS e JavaScript, criando interfaces focando na experiencia do usuario</p>
+    <div class="bg brush-bg">
+        <header class="header">
+            <div class="menu container">
+                <!-- Nav -->
+                <img src="images/nav-bg.png" alt="">
+                <nav class="navbar">
+                    <ul class="navbar-itens">
+                        <li class="nav-item"><a href="#home">HOME</a></li>
+                        <li class="nav-item"><a href="#sobre">SOBRE</a></li>
+                        <li class="nav-item"><a href="#projetos">PROJETOS</a></li>
+                        <li class="nav-item"><a href="#contatos">CONTATOS</a></li>
+                    </ul>
+                </nav>
             </div>
-            <!-- Botões -->
-            <div class="cta-row">
-                <a href="#projetos" class="btn">PROJETOS</a>
-
-                    <button id="theme-toggle" class="lamp-btn" aria-label="Alternar tema escuro">
-                        <img src="images/dark-mode-lamp.png" alt="">
-                    </button>
-
-                <img src="images/code-icon.png" alt="Ícone de código" class="icon-code">
-
-                <a href="#contatos" class="btn">CONTATOS</a>
+        </header>
+        <!-- Main -->
+        <main class="main" id="home">
+            <div class="hero">
+                <!-- Nome e Parágrafo -->
+                <div class="hero-content container">
+                    <h1 class="name">Fellipe Barroso</h1>
+                    <p class="subtitle">Desenvolvedor Front-End especializado em HTML, CSS e JavaScript, criando interfaces focando na experiencia do usuario</p>
+                </div>
+                <!-- Botões -->
+                <div class="cta-row">
+                    <a href="#projetos" class="btn">PROJETOS</a>
+                        <button id="theme-toggle" class="lamp-btn" aria-label="Alternar tema escuro">
+                            <img src="images/dark-mode-lamp.png" alt="">
+                        </button>
+                    <img src="images/code-icon.png" alt="Ícone de código" class="icon-code">
+                    <a href="#contatos" class="btn">CONTATOS</a>
+                </div>
             </div>
-
-        </div>  
-    </main>
+        </main>
+    </div>
 
     <!-- Sobre Mim -->
-    <section class="about" id="sobre">
+    <section class="about bg" id="sobre">
         <div class="container">
             <h2 class="section-title">Sobre Mim</h2>
-            <img src="images/Brush.png" alt="">
+            <!-- <img src="images/Brush.png" alt=""> -->
             <p class="paragraph">Texto genérico criado apenas para ocupar espaço e demonstrar a aparência do conteúdo na página. As informações presentes aqui não possuem valor real e serão substituídas futuramente pelo texto definitivo, servindo apenas como um exemplo temporário durante o desenvolvimento do projeto.</p>
         </div>
     </section>
@@ -94,7 +90,7 @@
                     <!-- Projeto Destaque -->
                     <article class="project-card featured">
                         <div class="project-image">
-                            <img src="#" alt=" projeto Destaque">
+                            <img src="images/portfolio.png" alt=" projeto Destaque">
                         </div>
                     </article>
 
@@ -120,16 +116,23 @@
                 </button>
 
             </div> <!-- Fechamento carousel -->
+
+            <!-- Botão Ver Todos -->
+            <div class="btn-all-wrapper">
+                <a href="#" class="btn-all">Todos os Projetos</a>
+            </div>
+
         </div> <!-- Fechamento container -->
     </section>
 
     <!-- Contatos e Redes Sociais -->
     <footer class="contacts" id="contatos">
-        <div class="container">
-
+        <img src="images/footer-edge.png" alt="" class="footer-edge">
+        <div class="container footer">
+            <img src="" alt="">
             <div class="footer-content">
                 <h2 class="section-title">Me Contate</h2>
-                <p class="paragraph">Gostou do meu trabalho?
+                <p class="paragraph">Gostou do meu trabalho? <br>
                 Entre em contato, e seu projeto pode sair do papel e ir para as telas!</p>
             </div>
             
@@ -138,22 +141,22 @@
                 
                 <!-- Linkedin-->
                 <a href="#">
-                    <img src="#" alt="Linkedin">
+                    <img src="images/linkedin.png" alt="Linkedin">
                 </a>
 
                 <!-- GitHub -->
                 <a href="#">
-                    <img src="#" alt="GitHub">
+                    <img src="images/github.png" alt="GitHub">
                 </a>
 
                 <!-- Email -->
                 <a href="#">
-                    <img src="#" alt="Gmail">
+                    <img src="images/email.png" alt="Gmail">
                 </a>
 
                 <!-- Whatsapp -->
                 <a href="#">
-                    <img src="#" alt="Whatsapp">
+                    <img src="images/whatsapp.png" alt="Whatsapp">
                 </a>
 
             </div>
