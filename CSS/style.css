@@ -21,6 +21,7 @@
 
 .container {
     width: 100%;
+    max-width: 1950px;
 }
 
 body {
@@ -117,3 +118,62 @@ body {
 
 /* Botões */
 
+.cta-row {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.btn {
+    position: relative;
+    width: 100%;
+
+    margin-top: 90px;
+    padding: 10px 80px;
+
+    font-family: var(--font3);
+    font-size: 1.5rem;
+    color: var(--text-color);
+    text-decoration: none;
+
+    background-color: var(--button-color);
+    border: 2px solid var(--primary-color);
+    border-right: 10px solid var(--primary-color);
+    border-bottom: 10px solid var(--primary-color);
+    border-radius: 15px;
+}
+
+.cta-row .icon-code {
+    margin-top: 100px;
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+}
+
+/* Lampada */
+
+
+
+.lamp-btn {
+    position: absolute;
+    left: 25px;
+    top: 152px;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.lamp-btn img {
+    height: 120px;
+    width: 45px;
+}
+
+.about {
+    margin-top: 1000px;
+}
