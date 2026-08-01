@@ -40,6 +40,7 @@ body {
     --second-color: #434343; /* Preto - Cor dos sub-títulos */
     --button-color: #FFF8ED; /* Cor de fundo dos botões */
     --text-color: #1A1A1A; /* Cor para textos */
+    --text-white: #f5f5f5; /* Cor para textos */
 
     --font1: "Kaushan Script"; /* Fonte para títulos e navegação */
     --font2: "Caveat"; /* Fonte para títulos e navegação */
@@ -48,4 +49,37 @@ body {
 
 
 /* Estilização da página */
+
+.menu {
+    position: relative;
+}
+
+.menu img {
+    width: 100vw;
+    height: 80px;
+}
+
+.navbar {
+    position: relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.navbar-itens {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+    list-style: none;
+    margin-top: -110px;
+    font-family: var(--font1);
+    font-size: 1.1rem;
+}
+
+.navbar-itens a {
+    text-decoration: none;
+    color: var(--text-white);
+}
 
